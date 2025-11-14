@@ -1,3 +1,18 @@
 # Mean-Variance-Standard Deviation Calculator
 
-This is the boilerplate for the Mean-Variance-Standard Deviation Calculator project. Instructions for building your project can be found at https://www.freecodecamp.org/learn/data-analysis-with-python/data-analysis-with-python-projects/mean-variance-standard-deviation-calculator
+
+A small Python project that computes mean, variance and standard deviation for a list of numbers using NumPy.
+
+## Features
+- Compute mean, variance and standard deviation for input arrays.
+- Returns results in a dictionary with keys: `mean`, `variance`, `standard_deviation`.
+- Includes unit tests and example usage.
+
+## Requirements
+- Python 3.8+
+- NumPy
+- pytest (for running tests)
+
+Install dependencies:
+```bash
+python -m pip install numpy pytest
